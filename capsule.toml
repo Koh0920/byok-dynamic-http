@@ -1,0 +1,15 @@
+schema_version = "0.2"
+name = "byok-dynamic-http"
+version = "0.1.0"
+description = "Dynamic HTTP playground sample (GitHub API ping)"
+type = "app"
+default_target = "static"
+
+[targets.static]
+runtime = "web"
+entrypoint = "index.html"
+public = ["index.html"]
+
+[playground]
+mode = "dynamic_http"
+connect_allowlist = ["https://api.github.com"]
